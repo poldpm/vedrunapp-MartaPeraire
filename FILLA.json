@@ -1,12 +1,12 @@
 {
   "mestra": "Marta Peraire",
-  "mareVersio": "v391",
+  "mareVersio": "v392",
   "propis": [
     "manifest.webmanifest",
     "manifest.json"
   ],
   "rol": "especialista",
-  "sincronitzat": "2026-11-25",
+  "sincronitzat": "2026-11-29",
   "fitxersMare": [
     ".gitignore",
     "CLAUDE.md",
